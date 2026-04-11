@@ -363,6 +363,3 @@ For questions or issues:
    - Verify dataset integrity
 
 ---
-
-**Built with ❤️ using Python, scikit-learn, NLTK, and Gradio, **
-**Made by Batchu Gnana Sampath 😉**
